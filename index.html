@@ -223,7 +223,7 @@ V.profile=()=>`<div class="pg"><div class="row" style="margin-bottom:18px"><div 
 function dark(){S.dk=!S.dk;$('#ph').classList.toggle('dk',S.dk);go('profile',1)}
 const bkt=(t,ttl,sub='')=>`<div class="bh"><button class="ibtn" onclick="go('${t}')">${ic('back')}</button><div class="g"><h2>${ttl}</h2>${sub?`<div class="sub" style="margin:0">${sub}</div>`:''}</div></div>`;
 /* SPLASH + ONBOARDING + AUTH */
-V.splash=()=>`<div class="spl"><div class="orb"><i></i><i></i><b></b></div><h1 style="font-size:56px;margin-top:34px">ORBIT</h1><p style="font-weight:600;margin-top:6px">Everything you need, in one orbit</p></div>`;
+V.splash=()=>`<div class="spl"><div class="orb"><i></i><i></i><b></b></div><h1 style="font-size:56px;margin-top:34px">MANJUJUJU</h1><p style="font-weight:600;margin-top:6px">jujujuju</p></div>`;
 A.splash=()=>S.tm.push(setTimeout(()=>go('onb'),2200));
 const OB=[['🚕','Rides in minutes','Book a taxi with live tracking and fair prices.'],['🍛','Food you love','Order from kitchens near you in under 12 minutes.'],['📦','Send and stay','Courier a package or book a weekend stay in one app.']];S.ob=0;
 V.onb=()=>{const o=OB[S.ob];return `<div class="full y"><button class="pill" style="align-self:flex-end;background:#14120B;color:var(--y)" onclick="go('login')">Skip</button><div class="bub">${o[0]}</div><h1 style="text-align:center;font-size:34px">${o[1]}</h1><p style="text-align:center;margin:10px 10px 0;font-weight:500">${o[2]}</p><div class="dts">${OB.map((_,i)=>`<i class="${i==S.ob?'on':''}"></i>`).join('')}</div><button class="btn k" style="margin-top:auto" onclick="S.ob<2?(S.ob++,go('onb')):(S.ob=0,go('login'))">${S.ob<2?'Next':'Get started'}</button></div>`};
