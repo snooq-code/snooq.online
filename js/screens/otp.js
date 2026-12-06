@@ -1,0 +1,3 @@
+/* Screen: otp */
+V.otp=()=>`<div class="full">${bkt('login','')}<h1>Enter the code</h1><p class="sub" style="margin-top:10px">Sent to +91 98765 43214</p><div class="otp">${[0,1,2,3].map(()=>`<input maxlength="1" inputmode="numeric" oninput="otpn(this)" aria-label="Digit">`).join('')}</div><div style="text-align:center"><button class="pill" onclick="fillOtp()">Auto-fill 4829</button><p class="sub" style="margin-top:16px">Resend code in <b id="rs">0:30</b></p></div><button class="btn" style="margin-top:auto" onclick="go('loc')">Verify</button></div>`;
+A.otp=()=>{let s=30;S.tm.push(setInterval(()=>{s=Math.max(0,s-1);const e=$('#rs');e&&(e.textContent='0:'+String(s).padStart(2,'0'))},1000))};

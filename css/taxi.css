@@ -1,0 +1,21 @@
+/* ===== Yellu Rides: original yellow and white theme ===== */
+.gold{background:linear-gradient(transparent 62%,var(--y) 62%);color:inherit;-webkit-background-clip:border-box;background-clip:border-box;padding:0 2px}
+.tbar{position:sticky;bottom:8px;margin-top:22px;display:flex;justify-content:space-around;background:#14120B;border-radius:26px;padding:8px;box-shadow:0 12px 30px #0005;z-index:3}
+.tbar button{border:0;background:none;color:#a9a48f;font:600 11px Figtree;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 10px;border-radius:18px;cursor:pointer;transition:all .3s}
+.tbar button.on{background:var(--y);color:#14120B}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;margin:18px 0}
+.tgrid button{border:0;background:none;color:var(--ink);font:600 12px Figtree;text-align:center;cursor:pointer}
+.tgrid .chip{width:58px;height:58px;border-radius:20px;margin:0 auto 6px;transition:transform .2s}.tgrid button:active .chip{transform:scale(.88)}
+.lcard{position:relative;overflow:hidden;border-radius:26px;padding:18px;background:var(--y) var(--topo);color:#14120B;cursor:pointer}
+.lcard small{color:#14120B;letter-spacing:.14em;font-size:11px;text-transform:uppercase;font-weight:700;opacity:.75}
+.lcard .sub{color:#14120Bb0}
+.vr{display:flex;align-items:center;gap:12px;padding:12px 14px;margin-bottom:10px;border-radius:22px;border:2px solid transparent;background:var(--card);cursor:pointer;transition:all .25s}
+.vr.on{border-color:var(--y);background:var(--soft);box-shadow:0 10px 24px #f5b80040;transform:translateY(-2px)}
+.vr b{display:block;font-size:15px}.vr span{font-size:12px;color:var(--mute)}.vr .g{min-width:0}
+.vc{flex:0 0 150px;scroll-snap-align:start;background:var(--card);border-radius:22px;padding:12px;cursor:pointer;transition:transform .2s}.vc:active{transform:scale(.96)}
+.vc b,.vc span{display:block}.vc span{font-size:12px;color:var(--mute);margin-bottom:6px}
+.blk{border-radius:28px;padding:24px 20px 8px;background:var(--y) var(--topo);color:#14120B;text-align:center;overflow:hidden}
+.blk .sub{color:#14120Bb0}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.perks div{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:16px;padding:12px;font:600 13px Figtree;color:var(--ink)}
+.avr{width:108px;height:108px;border-radius:50%;margin:auto;display:grid;place-items:center;border:3px solid var(--y);box-shadow:0 0 0 6px var(--soft)}

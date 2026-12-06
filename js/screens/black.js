@@ -1,0 +1,6 @@
+/* Screen: black (Yellu Black chauffeur service) */
+const FL=[['Mercedes E-Class','3 seats · 2 bags',612],['BMW 5 Series','3 seats · 2 bags',668],['Audi A6','3 seats · 2 bags',640]];
+V.black=()=>`<div class="pg">${bkt('taxihub','')}<div class="blk"><div class="sub" style="letter-spacing:.35em;font-weight:700">CHAUFFEUR SERVICE</div><h1 style="font-size:46px;margin-top:6px">Yellu <span class="gold">Black</span></h1><p class="sub" style="margin:10px 0 0">Arrive in quiet comfort with trained chauffeurs and premium sedans.</p><div style="margin-top:6px">${carSvg(270)}</div></div>
+<h2>The fleet</h2>${FL.map((f,i)=>`<div class="vr ${S.fl==i?'on':''}" onclick="S.fl=${i};go('black',1)">${carSvg(86)}<div class="g"><b>${f[0]}</b><span>${f[1]}</span></div><div class="d gold" style="font-size:20px">₹${f[2]}</div></div>`).join('')}
+<h2>Every ride includes</h2><div class="perks">${[['shield','Vetted chauffeurs'],['clock','Flight tracking'],['gift','Bottled water'],['chat','Free Wi-Fi'],['phone','Phone charger'],['star','Priority support']].map(x=>`<div>${ic(x[0],20)}${x[1]}</div>`).join('')}</div>
+<button class="btn" style="margin-top:16px" onclick="S.cv=4;go('fare')">Reserve a chauffeur</button>${TB('black')}</div>`;

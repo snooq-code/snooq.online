@@ -1,0 +1,3 @@
+/* Screen: dlg */
+V.dlg=()=>`${V.ride()}<div style="position:absolute;inset:0;background:#0008;display:grid;place-items:center;z-index:7;padding:28px"><div class="card" style="background-color:var(--bg);text-align:center;width:100%"><div style="font-size:44px">🚕</div><h2 style="margin:8px 0 4px">Cancel this ride?</h2><p class="sub">Ravi is already on the way. A ₹20 fee may apply.</p><button class="btn" style="margin-top:16px;background:var(--red);color:#fff" onclick="go('home')">Yes, cancel</button><button class="btn k" style="margin-top:10px" onclick="go('ride')">Keep my ride</button></div></div>`;
+A.dlg=A.ride;

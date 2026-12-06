@@ -1,0 +1,2 @@
+/* Screen: offline */
+V.offline=()=>`<div class="full" style="text-align:center;justify-content:center"><div style="font-size:80px">📡</div><h1 style="font-size:30px;margin-top:10px">No connection</h1><p class="sub" style="margin:10px 24px 24px">Check your Wi-Fi or mobile data, then try again. Your active orders are safe.</p><button class="btn" onclick="this.innerHTML='<span class=spn></span>Retrying';setTimeout(()=>go('profile'),1200)">Try again</button></div>`;

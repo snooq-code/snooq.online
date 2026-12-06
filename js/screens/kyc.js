@@ -1,0 +1,2 @@
+/* Screen: kyc */
+V.kyc=()=>`<div class="pg">${bkt('wallet','Verify your wallet','Raise your limit to ₹1,00,000')}<div class="card"><b>2 of 4 steps done</b><div class="bar"><i style="width:50%"></i></div></div><h2>Steps</h2>${[['check','Phone number','Verified',1],['check','Email','Verified',1],['user','Aadhaar','Takes 1 minute',0],['shield','PAN card','Optional',0]].map(x=>R(x[0],x[1],x[2],x[3]?'':CH)).join('')}<button class="btn" style="margin-top:8px" onclick="toast('Aadhaar verification started')">Continue</button></div>`;

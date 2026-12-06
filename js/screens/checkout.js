@@ -1,0 +1,10 @@
+/* Screen: checkout */
+V.checkout=()=>{const c=Object.keys(S.cart).length?S.cart:{0:1},sub=Object.entries(c).reduce((a,[i,q])=>a+MENU[i][2]*q,0),dis=S.cp&&sub>=499?Math.round(sub*.2):0,tax=Math.round((sub-dis)*.05),tot=sub-dis+tax+S.tip+(sub>=499?0:30);S.tot=tot;
+return `<div class="pg">${bkt('food','Checkout','Meghana Kitchen')}<div class="card row">${ic('pin')}<div class="g"><b>Home</b><span>Indiranagar, 12th Main</span></div><button class="pill" onclick="toast('Address list')">Change</button></div>
+<div class="card row" style="margin-top:10px">${ic('clock')}<div class="g"><b>Delivery in 12 min</b><span>Standard · free above ₹499</span></div></div>
+<h2>Your order</h2><div class="card">${Object.entries(c).map(([i,q])=>`<div class="row" style="padding:6px 0"><div class="g"><b style="font-size:14px">${q} × ${MENU[i][0]}</b></div><b>₹${MENU[i][2]*q}</b></div>`).join('')}</div>
+<div class="card row" style="margin-top:10px">${ic('tag')}<div class="g"><b>YELLU20</b><span>${sub>=499?'20% off applied':'Add ₹'+(499-sub)+' more to use'}</span></div><button class="pill" onclick="S.cp=!S.cp;go('checkout',1)">${S.cp?'Remove':'Apply'}</button></div>
+<h2>Tip your rider</h2><div class="chips">${[0,10,20,30].map(t=>`<button class="cp ${S.tip==t?'on':''}" onclick="S.tip=${t};go('checkout',1)">${t?'₹'+t:'No tip'}</button>`).join('')}</div>
+<h2>Pay with</h2>${PM.map((p,i)=>`<div class="card row" style="margin-bottom:8px" onclick="S.pm=${i};go('checkout',1)">${ic(p[2])}<div class="g"><b>${p[0]}</b><span>${p[1]}</span></div><i class="rd ${S.pm==i?'on':''}"></i></div>`).join('')}
+<div class="card" style="margin-top:12px">${[['Subtotal','₹'+sub],['Discount','−₹'+dis],['Taxes','₹'+tax],['Delivery',sub>=499?'Free':'₹30'],['Tip','₹'+S.tip]].map(x=>`<div class="row" style="padding:4px 0"><span class="g">${x[0]}</span><b style="font-size:14px">${x[1]}</b></div>`).join('')}</div>
+<button class="btn k" style="margin-top:14px;justify-content:space-between" onclick="done('Order placed','Arrives in about 12 min','ftrack')"><span>Place order</span><span>₹${tot}</span></button></div>`};

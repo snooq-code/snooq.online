@@ -1,0 +1,2 @@
+/* Screen: fav */
+V.fav=()=>`<div class="pg">${bkt('profile','Favourites')}<h2 style="margin-top:6px">Restaurants</h2>${R('food','Meghana Kitchen','Biryani · ★ 4.6','★',"go('food')")}${R('food','CTR Dosa House','South Indian · ★ 4.7','★',"go('rest')")}<h2>Stays</h2>${R('bed','The Mist Estate','Coorg · ₹6,400 / night','★',"go('hotel')")}<h2>Places</h2>${R('home','Home','Indiranagar, 12th Main','★',"go('pick')")}${R('pin','Work','Koramangala, 5th Block','★',"go('pick')")}</div>`;

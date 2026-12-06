@@ -1,0 +1,2 @@
+/* Screen: notifs */
+V.notifs=()=>`<div class="pg">${bkt('home','Notifications')}<h2 style="margin-top:6px">Today</h2>${[['car','Ravi is 3 min away','Your EV Prime ride',1],['tag','YELLU20 unlocked','20% off on food tonight',1],['box','Package picked up','YLU-2048 from HSR Layout',0]].map(n=>R(n[0],n[1],n[2],n[3]?'<i style="width:9px;height:9px;border-radius:50%;background:var(--red)"></i>':'')).join('')}<h2>Earlier</h2>${R('gift','You earned 86 coins','Cashback on Meghana Kitchen','')}${R('star','Rate your last ride','Ravi Kumar · Yesterday','')}</div>`;
